@@ -1,0 +1,109 @@
+<ion-content>
+
+  <!--NAV BAR-->
+  <div class="bloque"></div>
+  <header class="header">
+    <div class="hero">
+      <img src="assets/images/logo.jpg" alt="logo">
+    </div>
+  <h2><a routerLink="/home">HelpTest</a></h2>
+<nav>
+  <ul class="nav">
+    <li><a routerLink="/home" fragment="inicio">Home</a></li>
+    <li><a routerLink="/home" fragment="helptin">Emergency</a></li>
+    <li><a routerLink="/home" fragment="us">About</a></li>
+    <li><a routerLink="/info">Information</a></li>
+
+    <li>
+      <a href="#">Categories</a>
+      <ul class="dropdown">
+        <li><a routerLink="/home" fragment="inicio">Links</a></li>
+        <li><a routerLink="/home" fragment="helptin">Test</a></li>
+        <li><a routerLink="/home" fragment="us">Contacts</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav>
+    <button type="button">Register</button>
+    <button type="button">Log In</button>
+  </header>
+  <div class="bloque2"></div>
+
+  <!--SLIDERS-->
+  <section id="inicio" class="container">
+    <div class="slider-wrapper">
+      <div class="slider">
+        <img id="slider1" src="assets/images/fondo1.jpg" alt="">
+        <img id="slider2" src="assets/images/fondo2.png" alt="">
+      </div>
+      <div class="slider-nav">
+        <a href="#slider1"></a>
+        <a href="#slider2"></a>
+      </div>
+    </div>
+  </section>
+  <div class="bloque2"></div>
+
+  <div class="container2">
+
+    <section id="helptin" class="help-section">
+
+      <!-- LADO IZQUIERDO HELPTIN-->
+      <div class="help-left">
+        <div class="helptin">
+          <div class="circle csize-0 por-absolute animstate" style="animation-delay: 3.40s;"></div>
+          <div class="circle csize-1 por-absolute animstate" style="animation-delay: 3.50s;"></div>
+          <div class="circle csize-2 por-absolute animstate" style="animation-delay: 4.0s;"></div>
+
+          <h3 class="circle-title">B R E A T H<br>W I T H<br>M E...</h3>
+        </div>
+      </div>
+
+      <!-- LADO DERECHO CHATBOT-->
+      <div class="help-right">
+        <div class="chat-box">
+          <h1 class="main-title">Hey, I'm Helptin!</h1>
+
+          <div class="chat-body">
+            <p style="color: #5FC9B1;">Your mental health is our priority</p>
+            <p>In case of emergency talk with me</p><br>
+            <a type="button" href="https://wa.me/15556514001">CONTACT US!</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <section id="us" class="us-section">
+
+    <!-- LADO IZQUIERDO -->
+    <div class="logo-right">
+      <div class="info-box">
+        <div class="us-header">
+          <h3>Who are we?</h3>
+        </div>
+        <div class="us-body">
+          <br><br>
+          <p>We know things can get
+            tough, but you don't have to go through them alone.
+
+            We're a platform ready to provide you with
+            psychological support from our specialists<br><br>
+          <p style="color: #0EC29F; font-weight: bold;">(To do this, you'll need to sign up with
+            us)</p><br><br>
+          <p>Get information, take a test with
+            recommendations, and get help in
+            high-risk situations.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- LADO DERECHO -->
+    <div class="logo-left">
+      <img src="assets/images/helptest.jpg" alt="">
+    </div>
+
+  </section>
+
+</ion-content>
